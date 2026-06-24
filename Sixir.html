@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="so" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cilaajka Sh. Maxamuud Geele | Daawaynta Quraanka & Dhirta</title>
+    <style>
+        /* Midabada iyo Naqshadda Guud */
+        :root {
+            --primary-color: #1b4d3e; /* Cagaar madow dabiici ah */
+            --secondary-color: #cda45e; /* Dahabi soo jiidasho leh */
+            --text-dark: #2c3e50;
+            --light-bg: #f4f7f6;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--light-bg);
+            color: var(--text-dark);
+            line-height: 1.6;
+            text-align: right;
+        }
+
+        /* Qaybta Sare (Header) */
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 25px 20px;
+            text-align: center;
+            border-bottom: 4px solid var(--secondary-color);
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            margin-bottom: 5px;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            color: var(--secondary-color);
+            font-size: 1.1rem;
+            font-weight: bold;
+        }
+
+        /* Boorarka Weyn (Hero Section) */
+        .hero {
+            background: linear-gradient(rgba(27, 77, 62, 0.88), rgba(27, 77, 62, 0.88)), url('https://unsplash.com') no-repeat center center/cover;
+            color: white;
+            padding: 90px 20px;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 2.6rem;
+            margin-bottom: 20px;
+            color: var(--secondary-color);
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            max-width: 800px;
+            margin: 0 auto 35px auto;
+        }
+
+        /* Badhanka WhatsApp */
+        .btn-whatsapp {
+            display: inline-block;
+            background-color: #25D366;
+            color: white;
+            padding: 16px 38px;
+            font-size: 1.25rem;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 50px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+            transition: all 0.3s ease;
+        }
+
+        .btn-whatsapp:hover {
+            background-color: #20ba5a;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.35);
+        }
+
+        /* Qaybta Adeegyada (Services) */
+        .services-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.1rem;
+            margin-bottom: 45px;
+            color: var(--primary-color);
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 3px;
+            background-color: var(--secondary-color);
+            margin: 12px auto 0 auto;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background: white;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            border-top: 5px solid var(--primary-color);
+            transition: transform 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .service-card h3 {
+            color: var(--primary-color);
+            margin-bottom: 15px;
+            font-size: 1.45rem;
+        }
+
+        /* Hannaanka Daawaynta (Methodology) */
+        .methods {
+            background-color: white;
+            padding: 60px 20px;
+            border-top: 1px solid #e2e8f0;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        .methods-content {
+            max-width: 900px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .methods-content p {
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+            color: #4a5568;
+        }
+
+        /* Qaybta Hoose ee Ficilka (Call to Action) */
+        .cta-bottom {
+            text-align: center;
+            padding: 50px 20px;
+            background-color: #f8fafc;
+        }
+
+        .cta-bottom h3 {
+            color: var(--primary-color);
+            margin-bottom: 20px;
+            font-size: 1.6rem;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--primary-color);
+            color: white;
+            text-align: center;
+            padding: 35px 20px;
+            border-top: 4px solid var(--secondary-color);
+        }
+
+        footer p {
+            margin-bottom: 10px;
+            font-size: 1rem;
+        }
+
+        footer a {
+            color: var(--secondary-color);
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* Shaashadaha Yaryar (Responsive) */
+        @media (max-width: 768px) {
+            header h1 { font-size: 1.8rem; }
+            .hero h2 { font-size: 2rem; }
+            .hero p { font-size: 1.1rem; }
+            .services-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>CILAAD-BAX KELIYA OO SH. MAXAMUUD GEELE</h1>
+        <p>Daawaynta Sharciga ah ee Jinka, Isha, Tubinka iyo Sixirka</p>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h2>Miyaad La Ilmeysaa Xanuun Dawo Loo Waayey?</h2>
+        <p>Halkan waxaad ka helaysaa daryeel caafimaad oo dhammaystiran, kaas oo ku salaysan Kitaabka Alle (Quraanka Kariimka ah) iyo dhirta dabiiciga ah ee tijaabada ku soo baxay.</p>
+        <a href="https://wa.me." class="btn-whatsapp" target="_blank">
+            💬 Kala Xiriir WhatsApp (+252634216109)
+        </a>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-container">
+        <h2 class="section-title">Xanuunada aan Sifada Sharciga ah u Cilaajino</h2>
+        <div class="services-grid">
+            
+            <div class="service-card">
+                <h3>1. Daawaynta Jinka (Asraarta iyo Taabashada)</h3>
+                <p>Kaxaynta iyo gubidda jinka dhibaatada ku haya qofka, ha ahaato mid ku dhashay ama mid sixir lagu soo geliyey, ayadoo loo marayo Ruqyah Sharcig ah.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>2. Daawaynta Isha iyo Nexus-ka</h3>
+                <p>Isha iyo xaasidnimadu waa xaq. Waxaan u haynaa qofka dhibaataysan aayadihii iyo ducadii Rasuulka (NNKH) ee lagula tacaalayey dhibkeeda.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>3. Daawaynta Tuubinka (Ugaarta/Welwelka)</h3>
+                <p>Nadiifinta iyo daawaynta dhibaatooyinka tuubinka, welwelka joogtada ah, iyo cabsida aan jirin ee qofka maskaxda iyo jidhkaba ka daalisa.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Methodology Section -->
+    <section class="methods">
+        <div class="methods-content">
+            <h2 class="section-title">Habka Wax loo Daweeyo</h2>
+            <p><strong>Xalka Koowaad:</strong> Quraanka Kariimka ah oo lagu akhriyo bukaanka si loo saaro culays kasta oo ruuxi ah.</p>
+            <p><strong>Xalka Labaad:</strong> Adeegsiga dhir dabiici ah oo nadiif ah (sida Xasiidka, Sidirka, Saliidda Shaxda, iyo malabka) kuwaas oo waafaqsan tilmaamaha caafimaadka Islaamka.</p>
+        </div>
+    </section>
+
+    <!-- Call To Action -->
+    <section class="cta-bottom">
+        <h3>Ha Sugan, Caafimaadkaagu Waa Muhiim!</h3>
+        <a href="https://wa.me." class="btn-whatsapp" target="_blank">
+            👉 Hadda la ballan banso Shiikha
+        </a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Cilaajka Sh. Maxamuud Geele. Xuquuqda oo dhan waa dhowran tahay.</p>
+        <p>Telefoonka: <a href="tel:+252634216109">+252634216109</a></p>
+    </footer>
+
+</body>
+</html>
